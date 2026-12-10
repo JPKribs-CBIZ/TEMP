@@ -1,17 +1,13 @@
-server/src/services/blobStorage.ts
+
+Consistency
+Maintainability
 
 
-Make sure this weak hash algorithm is not used in a sensitive context here.
+2
+Medium
 
-Responsibility
-Security
-
-
-4
-High
-
-cryptography
-cwe
+convention
+editable-source
 ...
 +
 
@@ -20,23 +16,23 @@ Open
 
 Not assigned
 
-L186
-30min effort
+L1
+5min effort
 15 days ago
-server/src/services/hibp.ts
+server/src/services/webhookDispatch.ts
 
 
-Make sure this weak hash algorithm is not used in a sensitive context here.
+Prefer `node:crypto` over `crypto`.
 
-Responsibility
-Security
+Consistency
+Maintainability
 
 
-4
-High
+2
+Medium
 
-cryptography
-cwe
+convention
+editable-source
 ...
 +
 
@@ -45,137 +41,23 @@ Open
 
 Not assigned
 
-L25
-30min effort
+L1
+5min effort
 15 days ago
-.github/workflows/prod-release.yml
+server/src/services/workdayIntegration.ts
 
 
-Omitting "--ignore-scripts" allows lifecycle scripts to run during package installation.
+Prefer `node:crypto` over `crypto`.
 
-Responsibility
-Security
+Consistency
+Maintainability
 
 
 2
 Medium
 
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L93
-30min effort
-15 days ago
-
-
-"npx" can install packages on-demand and run their lifecycle scripts.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L99
-30min effort
-15 days ago
-
-
-Define exact package version to avoid installing unverified releases.
-
-Intentionality
-Security
-
-
-2
-Medium
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L99
-1h effort
-15 days ago
-
-
-"npx" can install packages on-demand and run their lifecycle scripts.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L110
-30min effort
-15 days ago
-
-
-Define exact package version to avoid installing unverified releases.
-
-Intentionality
-Security
-
-
-2
-Medium
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L110
-1h effort
-15 days ago
-server/src/routes/documents.ts
-
-
-Make sure the content length limit is safe here.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-express.js
+convention
+editable-source
 ...
 +
 
@@ -184,23 +66,23 @@ Open
 
 Not assigned
 
-L127
+L1
 5min effort
 15 days ago
-server/src/routes/sow.ts
+server/src/utils/cspHashes.ts
 
 
-Make sure the content length limit is safe here.
+Prefer `node:fs` over `fs`.
 
-Responsibility
-Security
+Consistency
+Maintainability
 
 
 2
 Medium
 
-cwe
-express.js
+convention
+editable-source
 ...
 +
 
@@ -209,23 +91,22 @@ Open
 
 Not assigned
 
-L36
+L1
 5min effort
 15 days ago
-server/src/routes/submissions.ts
 
 
-Make sure the content length limit is safe here.
+Prefer `node:crypto` over `crypto`.
 
-Responsibility
-Security
+Consistency
+Maintainability
 
 
 2
 Medium
 
-cwe
-express.js
+convention
+editable-source
 ...
 +
 
@@ -234,23 +115,47 @@ Open
 
 Not assigned
 
-L72
+L2
 5min effort
 15 days ago
-server/src/routes/translation.ts
+server/test/integration/helpers.ts
 
 
-Make sure the content length limit is safe here.
+Extract this nested ternary operation into an independent statement.
 
-Responsibility
-Security
+Intentionality
+Maintainability
 
 
 2
 Medium
 
-cwe
-express.js
+confusing
+editable-source
++
+
+
+Open
+
+Not assigned
+
+L46
+5min effort
+15 days ago
+server/test/unit/nexusReviewQueueAccess.test.ts
+
+
+Replace these 3 tests with a single Parameterized one.
+
+Consistency
+Maintainability
+
+
+2
+Medium
+
+bad-practice
+bun
 ...
 +
 
@@ -259,297 +164,6 @@ Open
 
 Not assigned
 
-L95
-5min effort
-15 days ago
-server/scripts/docusign-fields.js
-
-
-Log Injection via unsanitized user input
-
-Intentionality
-Security
-
-
-3
-Low
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L50
-30min effort
-15 days ago
-server/scripts/docusign-smoke.js
-
-
-Log Injection via unsanitized user input
-
-Intentionality
-Security
-
-
-3
-Low
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L77
-30min effort
-15 days ago
-
-
-Log Injection via unsanitized user input
-
-Intentionality
-Security
-
-
-3
-Low
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L79
-30min effort
-15 days ago
-
-
-Log Injection via unsanitized user input
-
-Intentionality
-Security
-
-
-3
-Low
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L83
-30min effort
-15 days ago
-
-
-Log Injection via unsanitized user input
-
-Intentionality
-Security
-
-
-3
-Low
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L85
-30min effort
-15 days ago
-
-
-Log Injection via unsanitized user input
-
-Intentionality
-Security
-
-
-3
-Low
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L96
-30min effort
-15 days ago
-server/scripts/docusign-template-raw.js
-
-
-Log Injection via unsanitized user input
-
-Intentionality
-Security
-
-
-3
-Low
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L28
-30min effort
-15 days ago
-
-
-Log Injection via unsanitized user input
-
-Intentionality
-Security
-
-
-3
-Low
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L29
-30min effort
-15 days ago
-scripts/azure/deploy-app-service.ps1
-
-
-Add error handling to this empty catch block.
-
-Intentionality
-Reliability
-
-
-3
-Low
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L107
-5min effort
-15 days ago
-
-
-Add error handling to this empty catch block.
-
-Intentionality
-Reliability
-
-
-3
-Low
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L108
-5min effort
-15 days ago
-
-
-Add error handling to this empty catch block.
-
-Intentionality
-Reliability
-
-
-3
-Low
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L297
-5min effort
-15 days ago
-
-
-Add error handling to this empty catch block.
-
-Intentionality
-Reliability
-
-
-3
-Low
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L625
-5min effort
-15 days ago
-scripts/test/live-api-test.ps1
-
-
-Add error handling to this empty catch block.
-
-Intentionality
-Reliability
-
-
-3
-Low
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L38
-5min effort
+L45
+10min effort
 15 days ago
