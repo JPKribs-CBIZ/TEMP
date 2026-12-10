@@ -1,213 +1,3 @@
-server/src/services/blobStorage.ts
-
-
-Path Traversal via unsanitized user input
-
-Intentionality
-Security
-
-
-1
-Blocker
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L304
-30min effort
-15 days ago
-client/src/components/Layout.tsx
-
-
-Browser Storage Poisoning via unsanitized user input
-
-Responsibility
-Security
-
-
-4
-High
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L158
-20min effort
-15 days ago
-
-
-Client-Side Request Forgery via unsanitized user input
-
-Responsibility
-Security
-
-
-4
-High
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L367
-20min effort
-15 days ago
-client/src/hooks/useAuth.tsx
-
-
-Browser Storage Poisoning via unsanitized user input
-
-Responsibility
-Security
-
-
-4
-High
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L49
-20min effort
-15 days ago
-client/src/hooks/useFeatures.ts
-
-
-Browser Storage Poisoning via unsanitized user input
-
-Responsibility
-Security
-
-
-4
-High
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L37
-20min effort
-15 days ago
-server/scripts/docusign-smoke.js
-
-
-Client-Side Request Forgery via unsanitized user input
-
-Responsibility
-Security
-
-
-4
-High
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L74
-20min effort
-15 days ago
-server/src/scripts/mailSend.ts
-
-
-Path Traversal via faulty LLM-supplied CLI arguments
-
-Intentionality
-Security
-
-
-4
-High
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L104
-30min effort
-15 days ago
-server/src/services/blobStorage.ts
-
-
-Make sure this weak hash algorithm is not used in a sensitive context here.
-
-Responsibility
-Security
-
-
-4
-High
-
-cryptography
-cwe
-...
-+
-
-
-Open
-
-Not assigned
-
-L167
-30min effort
-15 days ago
-server/src/services/hibp.ts
-
-
-Make sure this weak hash algorithm is not used in a sensitive context here.
-
-Responsibility
-Security
-
-
-4
-High
-
-cryptography
-cwe
-...
-+
-
-
-Open
-
-Not assigned
-
-L25
-30min effort
-15 days ago
 server/src/services/translation/configService.ts
 
 
@@ -230,1116 +20,6 @@ Open
 Not assigned
 
 L210
-10min effort
-15 days ago
-.github/workflows/main.yml
-
-
-Omitting "--ignore-scripts" allows lifecycle scripts to run during package installation.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L88
-30min effort
-15 days ago
-
-
-"npx" can install packages on-demand and run their lifecycle scripts.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L91
-30min effort
-15 days ago
-
-
-Define exact package version to avoid installing unverified releases.
-
-Intentionality
-Security
-
-
-2
-Medium
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L91
-1h effort
-15 days ago
-.github/workflows/pr.yml
-
-
-Omitting "--ignore-scripts" allows lifecycle scripts to run during package installation.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L44
-30min effort
-15 days ago
-
-
-Omitting "--ignore-scripts" allows lifecycle scripts to run during package installation.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L45
-30min effort
-15 days ago
-
-
-Omitting "--ignore-scripts" allows lifecycle scripts to run during package installation.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L46
-30min effort
-15 days ago
-
-
-Omitting "--ignore-scripts" allows lifecycle scripts to run during package installation.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L80
-30min effort
-15 days ago
-
-
-"npx" can install packages on-demand and run their lifecycle scripts.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L83
-30min effort
-15 days ago
-
-
-Define exact package version to avoid installing unverified releases.
-
-Intentionality
-Security
-
-
-2
-Medium
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L83
-1h effort
-15 days ago
-
-
-Omitting "--ignore-scripts" allows lifecycle scripts to run during package installation.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L102
-30min effort
-15 days ago
-
-
-"npx" can install packages on-demand and run their lifecycle scripts.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L107
-30min effort
-15 days ago
-
-
-Define exact package version to avoid installing unverified releases.
-
-Intentionality
-Security
-
-
-2
-Medium
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L107
-1h effort
-15 days ago
-
-
-Omitting "--ignore-scripts" allows lifecycle scripts to run during package installation.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L139
-30min effort
-15 days ago
-
-
-"npx" can install packages on-demand and run their lifecycle scripts.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L143
-30min effort
-15 days ago
-
-
-Define exact package version to avoid installing unverified releases.
-
-Intentionality
-Security
-
-
-2
-Medium
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L143
-1h effort
-15 days ago
-
-
-Omitting "--ignore-scripts" allows lifecycle scripts to run during package installation.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L174
-30min effort
-15 days ago
-
-
-Define exact package version to avoid installing unverified releases.
-
-Intentionality
-Security
-
-
-2
-Medium
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L180
-1h effort
-15 days ago
-
-
-"npx" can install packages on-demand and run their lifecycle scripts.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L180
-30min effort
-15 days ago
-
-
-Omitting "--ignore-scripts" allows lifecycle scripts to run during package installation.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L224
-30min effort
-15 days ago
-
-
-"npx" can install packages on-demand and run their lifecycle scripts.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L268
-30min effort
-15 days ago
-
-
-Define exact package version to avoid installing unverified releases.
-
-Intentionality
-Security
-
-
-2
-Medium
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L268
-1h effort
-15 days ago
-
-
-"npx" can install packages on-demand and run their lifecycle scripts.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L279
-30min effort
-15 days ago
-
-
-Define exact package version to avoid installing unverified releases.
-
-Intentionality
-Security
-
-
-2
-Medium
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L279
-1h effort
-15 days ago
-
-
-"npx" can install packages on-demand and run their lifecycle scripts.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L280
-30min effort
-15 days ago
-
-
-Define exact package version to avoid installing unverified releases.
-
-Intentionality
-Security
-
-
-2
-Medium
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L280
-1h effort
-15 days ago
-.github/workflows/prod-release.yml
-
-
-Omitting "--ignore-scripts" allows lifecycle scripts to run during package installation.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L93
-30min effort
-15 days ago
-
-
-"npx" can install packages on-demand and run their lifecycle scripts.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L99
-30min effort
-15 days ago
-
-
-Define exact package version to avoid installing unverified releases.
-
-Intentionality
-Security
-
-
-2
-Medium
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L99
-1h effort
-15 days ago
-
-
-"npx" can install packages on-demand and run their lifecycle scripts.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L110
-30min effort
-15 days ago
-
-
-Define exact package version to avoid installing unverified releases.
-
-Intentionality
-Security
-
-
-2
-Medium
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L110
-1h effort
-15 days ago
-.github/workflows/security-scan.yml
-
-
-Not enforcing HTTPS here might allow for redirections to insecure websites. Make sure it is safe here.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cryptography
-cwe
-...
-+
-
-
-Open
-
-Not assigned
-
-L114
-30min effort
-15 days ago
-
-
-Omitting "--only-binary :all:" can lead to the execution of setup scripts. Make sure it is safe here.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L222
-1h effort
-15 days ago
-.github/workflows/test-deploy.yml
-
-
-Omitting "--ignore-scripts" allows lifecycle scripts to run during package installation.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L56
-30min effort
-15 days ago
-
-
-Define exact package version to avoid installing unverified releases.
-
-Intentionality
-Security
-
-
-2
-Medium
-
-No tags
-+
-
-
-Open
-
-Not assigned
-
-L59
-1h effort
-15 days ago
-
-
-"npx" can install packages on-demand and run their lifecycle scripts.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L59
-30min effort
-15 days ago
-Dockerfile
-
-
-Omitting "--ignore-scripts" allows lifecycle scripts to run during package installation.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L16
-30min effort
-15 days ago
-
-
-Omitting "--ignore-scripts" allows lifecycle scripts to run during package installation.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L24
-30min effort
-15 days ago
-
-
-Omitting "--ignore-scripts" allows lifecycle scripts to run during package installation.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L38
-30min effort
-15 days ago
-Dockerfile.test
-
-
-Omitting "--ignore-scripts" allows lifecycle scripts to run during package installation.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L7
-30min effort
-15 days ago
-
-
-Omitting "--ignore-scripts" allows lifecycle scripts to run during package installation.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-former-hotspot
-+
-
-
-Open
-
-Not assigned
-
-L16
-30min effort
-15 days ago
-client/src/components/Layout.tsx
-
-
-API Traversal via unsanitized user input
-
-Intentionality
-Security
-
-
-2
-Medium
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L367
-30min effort
-15 days ago
-server/scripts/docusign-smoke.js
-
-
-Server-Side Request Forgery via unsanitized user input
-
-Intentionality
-Security
-
-
-2
-Medium
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L74
-30min effort
-15 days ago
-server/src/routes/documents.ts
-
-
-Make sure the content length limit is safe here.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-express.js
-...
-+
-
-
-Open
-
-Not assigned
-
-L127
-5min effort
-15 days ago
-server/src/routes/sow.ts
-
-
-Make sure the content length limit is safe here.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-express.js
-...
-+
-
-
-Open
-
-Not assigned
-
-L36
-5min effort
-15 days ago
-server/src/routes/submissions.ts
-
-
-Make sure the content length limit is safe here.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-express.js
-...
-+
-
-
-Open
-
-Not assigned
-
-L72
-5min effort
-15 days ago
-server/src/routes/translation.ts
-
-
-Make sure the content length limit is safe here.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-express.js
-...
-+
-
-
-Open
-
-Not assigned
-
-L95
-5min effort
-15 days ago
-server/src/services/blobStorage.ts
-
-
-Filesystem Oracle via unsanitized user input
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cwe
-+
-
-
-Open
-
-Not assigned
-
-L304
-30min effort
-15 days ago
-server/test/integration/fixtures.ts
-
-
-Make sure that using this pseudorandom number generator is safe here.
-
-Responsibility
-Security
-
-
-2
-Medium
-
-cryptography
-cwe
-...
-+
-
-
-Open
-
-Not assigned
-
-L8
 10min effort
 15 days ago
 client/src/pages/AdminApiKeys.tsx
@@ -1464,4 +144,1099 @@ Not assigned
 
 L151
 15min effort
+15 days ago
+client/src/components/Layout.tsx
+
+
+Review this async function: it has no await expression.
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+async
+type-dependent
++
+
+
+Open
+
+Not assigned
+
+L360
+5min effort
+15 days ago
+client/src/components/ui/command.tsx
+
+
+Unknown property 'cmdk-input-wrapper' found
+
+Intentionality
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+jsx
+react
++
+
+
+Open
+
+Not assigned
+
+L39
+5min effort
+15 days ago
+client/src/pages/AdminClientSOW.tsx
+
+
+Ambiguous spacing before next element span
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+react
++
+
+
+Open
+
+Not assigned
+
+L346
+5min effort
+15 days ago
+client/src/pages/AdminClients.tsx
+
+
+Ambiguous spacing after previous element input
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+react
++
+
+
+Open
+
+Not assigned
+
+L136
+5min effort
+15 days ago
+client/src/pages/AdminNews.tsx
+
+
+Ambiguous spacing after previous element input
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+react
++
+
+
+Open
+
+Not assigned
+
+L425
+5min effort
+15 days ago
+
+
+Ambiguous spacing after previous element input
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+react
++
+
+
+Open
+
+Not assigned
+
+L595
+5min effort
+15 days ago
+client/src/pages/AdminNotificationTemplates.tsx
+
+
+Non-interactive elements should not be assigned mouse or keyboard event listeners.
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+accessibility
+react
++
+
+
+Open
+
+Not assigned
+
+L208
+5min effort
+15 days ago
+
+
+Visible, non-interactive elements with click handlers must have at least one keyboard listener.
+
+Intentionality
+Reliability
+
+
+3
+Low
+
+accessibility
+react
++
+
+
+Open
+
+Not assigned
+
+L208
+5min effort
+15 days ago
+scripts/azure/deploy-app-service.ps1
+
+
+Add error handling to this empty catch block.
+
+Intentionality
+Reliability
+
+
+3
+Low
+
+No tags
++
+
+
+Open
+
+Not assigned
+
+L107
+5min effort
+15 days ago
+
+
+Add error handling to this empty catch block.
+
+Intentionality
+Reliability
+
+
+3
+Low
+
+No tags
++
+
+
+Open
+
+Not assigned
+
+L108
+5min effort
+15 days ago
+
+
+Add error handling to this empty catch block.
+
+Intentionality
+Reliability
+
+
+3
+Low
+
+No tags
++
+
+
+Open
+
+Not assigned
+
+L297
+5min effort
+15 days ago
+
+
+Add error handling to this empty catch block.
+
+Intentionality
+Reliability
+
+
+3
+Low
+
+No tags
++
+
+
+Open
+
+Not assigned
+
+L625
+5min effort
+15 days ago
+scripts/buildFbTaxPdf.js
+
+
+Use `new Array()` instead of `Array()`.
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+3
+Low
+
+convention
++
+
+
+Open
+
+Not assigned
+
+L378
+5min effort
+15 days ago
+scripts/buildRegionalFbTaxPdfs.js
+
+
+Use `replaceAll()` with a string literal instead of this global regex.
+
+Intentionality
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+3
+Low
+
+editable-source
+es2021
+...
++
+
+
+Open
+
+Not assigned
+
+L266
+5min effort
+15 days ago
+
+
+Use `new Array()` instead of `Array()`.
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+3
+Low
+
+convention
++
+
+
+Open
+
+Not assigned
+
+L347
+5min effort
+15 days ago
+scripts/diagrams/generate-diagrams.mjs
+
+
+Use `replaceAll()` with a string literal instead of this global regex.
+
+Intentionality
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+3
+Low
+
+editable-source
+es2021
+...
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L175
+5min effort
+1 day ago
+
+
+Use `replaceAll()` with a string literal instead of this global regex.
+
+Intentionality
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+3
+Low
+
+editable-source
+es2021
+...
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L820
+5min effort
+1 day ago
+
+
+Use `replaceAll()` with a string literal instead of this global regex.
+
+Intentionality
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+3
+Low
+
+editable-source
+es2021
+...
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L821
+5min effort
+1 day ago
+
+
+Use `replaceAll()` with a string literal instead of this global regex.
+
+Intentionality
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+3
+Low
+
+editable-source
+es2021
+...
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L822
+5min effort
+1 day ago
+
+
+Use `replaceAll()` with a string literal instead of this global regex.
+
+Intentionality
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+3
+Low
+
+editable-source
+es2021
+...
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L823
+5min effort
+1 day ago
+
+
+Use `replaceAll()` with a string literal instead of this global regex.
+
+Intentionality
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+3
+Low
+
+editable-source
+es2021
+...
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L824
+5min effort
+1 day ago
+
+
+Use `replaceAll()` with a string literal instead of this global regex.
+
+Intentionality
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+3
+Low
+
+editable-source
+es2021
+...
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L860
+5min effort
+1 day ago
+scripts/test/live-api-test.ps1
+
+
+Add error handling to this empty catch block.
+
+Intentionality
+Reliability
+
+
+3
+Low
+
+No tags
++
+
+
+Open
+
+Not assigned
+
+L38
+5min effort
+15 days ago
+server/scripts/docusign-fields.js
+
+
+Use `replaceAll()` with a string literal instead of this global regex.
+
+Intentionality
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+3
+Low
+
+editable-source
+es2021
+...
++
+
+
+Open
+
+Not assigned
+
+L19
+5min effort
+15 days ago
+server/scripts/docusign-smoke.js
+
+
+Use `replaceAll()` with a string literal instead of this global regex.
+
+Intentionality
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+3
+Low
+
+editable-source
+es2021
+...
++
+
+
+Open
+
+Not assigned
+
+L25
+5min effort
+15 days ago
+server/scripts/docusign-template-raw.js
+
+
+Use `replaceAll()` with a string literal instead of this global regex.
+
+Intentionality
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+3
+Low
+
+editable-source
+es2021
+...
++
+
+
+Open
+
+Not assigned
+
+L10
+5min effort
+15 days ago
+server/scripts/docusign-templates.js
+
+
+Use `replaceAll()` with a string literal instead of this global regex.
+
+Intentionality
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+3
+Low
+
+editable-source
+es2021
+...
++
+
+
+Open
+
+Not assigned
+
+L10
+5min effort
+15 days ago
+server/src/app.ts
+
+
+Review this async function: it has no await expression.
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+async
+type-dependent
++
+
+
+Open
+
+Not assigned
+
+L142
+5min effort
+15 days ago
+server/src/routes/admin.ts
+
+
+Review this async function: it has no await expression.
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+async
+type-dependent
++
+
+
+Open
+
+Not assigned
+
+L1129
+5min effort
+15 days ago
+server/src/routes/notificationAdmin.ts
+
+
+Review this async function: it has no await expression.
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+async
+type-dependent
++
+
+
+Open
+
+Not assigned
+
+L565
+5min effort
+15 days ago
+server/src/routes/notifications.ts
+
+
+Review this async function: it has no await expression.
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+async
+type-dependent
++
+
+
+Open
+
+Not assigned
+
+L152
+5min effort
+15 days ago
+server/src/scripts/rescanPendingDocuments.ts
+
+
+Review this async function: it has no await expression.
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+async
+type-dependent
++
+
+
+Open
+
+Not assigned
+
+L45
+5min effort
+15 days ago
+server/src/services/emailService.ts
+
+
+Review this async function: it has no await expression.
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+async
+type-dependent
++
+
+
+Open
+
+Not assigned
+
+L223
+5min effort
+15 days ago
+server/src/services/physicalNexus.ts
+
+
+Review this async function: it has no await expression.
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+async
+type-dependent
++
+
+
+Open
+
+Not assigned
+
+L70
+5min effort
+15 days ago
+server/src/services/sessionStore.ts
+
+
+Review this async function: it has no await expression.
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+async
+type-dependent
++
+
+
+Open
+
+Not assigned
+
+L67
+5min effort
+15 days ago
+
+
+Review this async function: it has no await expression.
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+async
+type-dependent
++
+
+
+Open
+
+Not assigned
+
+L76
+5min effort
+15 days ago
+server/src/services/translation/configService.ts
+
+
+Review this async function: it has no await expression.
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+async
+type-dependent
++
+
+
+Open
+
+Not assigned
+
+L41
+5min effort
+15 days ago
+
+
+Review this async function: it has no await expression.
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+async
+type-dependent
++
+
+
+Open
+
+Not assigned
+
+L89
+5min effort
+15 days ago
+server/src/services/webhookDispatch.ts
+
+
+Review this async function: it has no await expression.
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+async
+type-dependent
++
+
+
+Open
+
+Not assigned
+
+L49
+5min effort
 15 days ago
