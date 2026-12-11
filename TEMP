@@ -1,340 +1,327 @@
-client/e2e/a11y-detail.spec.ts
+scripts/api/generate-openapi.mjs
 
 
-Add at least one assertion to this test case.
-
-Adaptability
-Maintainability
-
-
-1
-Blocker
-
-bun
-chai
-...
-+
-
-
-Open
-
-Not assigned
-
-L20
-10min effort
-15 days ago
-client/src/hooks/useConfirm.tsx
-
-
-Refactor this function to not always return the same value.
+Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.
 
 Intentionality
-Maintainability
+Reliability
 
 
-1
-Blocker
+2
+Medium
 
-editable-source
+performance
+regex
 +
 
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L91
-4min effort
-15 days ago
-client/src/components/USMap.tsx
-
-
-Refactor this function to reduce its Cognitive Complexity from 17 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L69
-7min effort
-15 days ago
-client/src/pages/AdminClientSOW.tsx
-
-
-Refactor this function to reduce its Cognitive Complexity from 31 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L85
-21min effort
-15 days ago
-client/src/pages/AdminEmailTest.tsx
-
-
-Refactor this function to reduce its Cognitive Complexity from 30 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L42
+L297
 20min effort
-15 days ago
-client/src/pages/AdminHierarchy.tsx
+12 minutes ago
+scripts/code-reference/generate-code-reference.mjs
 
 
-Refactor this function to reduce its Cognitive Complexity from 23 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L313
-13min effort
-15 days ago
-client/src/pages/BulkUpload.tsx
-
-
-Refactor this function to reduce its Cognitive Complexity from 17 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Drover, Rob
-Drover, Rob
-
-L447
-7min effort
-4 days ago
-client/src/pages/FilingCalendar.tsx
-
-
-Refactor this function to reduce its Cognitive Complexity from 18 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L561
-8min effort
-15 days ago
-client/src/pages/MonthlyData.tsx
-
-
-Refactor this function to reduce its Cognitive Complexity from 21 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L87
-11min effort
-15 days ago
-client/src/services/api.ts
-
-
-Prefer `throw error` over `return Promise.reject(error)`.
+Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.
 
 Intentionality
+Reliability
+
+
+2
+Medium
+
+performance
+regex
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L626
+20min effort
+4 hours ago
+
+
+Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.
+
+Intentionality
+Reliability
+
+
+2
+Medium
+
+performance
+regex
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L669
+20min effort
+12 minutes ago
+
+
+Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.
+
+Intentionality
+Reliability
+
+
+2
+Medium
+
+performance
+regex
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L683
+20min effort
+4 hours ago
+
+
+Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.
+
+Intentionality
+Reliability
+
+
+2
+Medium
+
+performance
+regex
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L1555
+20min effort
+4 hours ago
+
+
+Make sure the "PATH" variable only contains fixed, unwriteable directories.
+
+Intentionality
+Security
+
+
+3
+Low
+
+cwe
+former-hotspot
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L155
+15min effort
+4 hours ago
+server/src/routes/auth.ts
+
+
+Review this async function: it has no await expression.
+
+Consistency
+Reliability
+
+
+3
+Low
 Maintainability
 
 
-4
-High
+2
+Medium
 
 async
-confusing
-...
+type-dependent
 +
 
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L90
+L1197
 5min effort
-15 days ago
-scripts/buildFbTaxPdf.js
+4 hours ago
+server/src/routes/tasks.ts
 
 
-Refactor this function to reduce its Cognitive Complexity from 22 to the 15 allowed.
+Review this async function: it has no await expression.
 
-Adaptability
+Consistency
+Reliability
+
+
+3
+Low
 Maintainability
 
 
-4
-High
+2
+Medium
 
-brain-overload
-editable-source
+async
+type-dependent
 +
 
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L34
-12min effort
-15 days ago
+L750
+5min effort
+4 hours ago
+server/src/services/scheduler.ts
 
 
-Refactor this function to reduce its Cognitive Complexity from 35 to the 15 allowed.
+Review this async function: it has no await expression.
 
-Adaptability
+Consistency
+Reliability
+
+
+3
+Low
 Maintainability
 
 
-4
-High
+2
+Medium
 
-brain-overload
-editable-source
+async
+type-dependent
 +
 
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L86
-25min effort
-15 days ago
-scripts/buildRegionalFbTaxPdfs.js
+L355
+5min effort
+4 hours ago
 
 
-Refactor this function to reduce its Cognitive Complexity from 22 to the 15 allowed.
+Review this async function: it has no await expression.
 
-Adaptability
+Consistency
+Reliability
+
+
+3
+Low
 Maintainability
 
 
-4
-High
+2
+Medium
 
-brain-overload
-editable-source
+async
+type-dependent
 +
 
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L67
-12min effort
-15 days ago
+L432
+5min effort
+4 hours ago
 
 
-Refactor this function to reduce its Cognitive Complexity from 35 to the 15 allowed.
+Review this async function: it has no await expression.
 
-Adaptability
+Consistency
+Reliability
+
+
+3
+Low
 Maintainability
 
 
-4
-High
+2
+Medium
 
-brain-overload
-editable-source
+async
+type-dependent
 +
 
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L144
-25min effort
-15 days ago
-scripts/ci/osv-gate.mjs
+L475
+5min effort
+4 hours ago
+
+
+Review this async function: it has no await expression.
+
+Consistency
+Reliability
+
+
+3
+Low
+Maintainability
+
+
+2
+Medium
+
+async
+type-dependent
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L484
+5min effort
+4 hours ago
+scripts/api/generate-openapi.mjs
 
 
 Refactor this function to reduce its Cognitive Complexity from 16 to the 15 allowed.
@@ -353,40 +340,15 @@ editable-source
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L234
+L244
 6min effort
-15 days ago
-scripts/diagrams/export-diagrams.mjs
+12 minutes ago
 
 
-Refactor this function to reduce its Cognitive Complexity from 40 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Drover, Rob
-Drover, Rob
-
-L140
-30min effort
-1 day ago
-scripts/diagrams/generate-diagrams.mjs
-
-
-Refactor this function to reduce its Cognitive Complexity from 34 to the 15 allowed.
+Refactor this function to reduce its Cognitive Complexity from 28 to the 15 allowed.
 
 Adaptability
 Maintainability
@@ -405,33 +367,9 @@ Open
 Drover, Rob
 Drover, Rob
 
-L370
-24min effort
-1 day ago
-
-
-Refactor this function to reduce its Cognitive Complexity from 34 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Drover, Rob
-Drover, Rob
-
-L1320
-24min effort
-1 day ago
+L454
+18min effort
+12 minutes ago
 
 
 Refactor this function to reduce its Cognitive Complexity from 26 to the 15 allowed.
@@ -453,13 +391,38 @@ Open
 Drover, Rob
 Drover, Rob
 
-L1467
+L539
 16min effort
-1 day ago
-server/src/routes/admin.ts
+12 minutes ago
+scripts/ci/osv-gate.mjs
 
 
-Refactor this function to reduce its Cognitive Complexity from 19 to the 15 allowed.
+This loop's stop condition tests "token" but the incrementer updates "page".
+
+Intentionality
+Maintainability
+
+
+4
+High
+
+confusing
+editable-source
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L355
+20min effort
+1 hour ago
+scripts/code-reference/generate-code-reference.mjs
+
+
+Refactor this function to reduce its Cognitive Complexity from 17 to the 15 allowed.
 
 Adaptability
 Maintainability
@@ -478,9 +441,155 @@ Open
 Drover, Rob
 Drover, Rob
 
-L262
-9min effort
-4 days ago
+L92
+7min effort
+4 hours ago
+
+
+Refactor this function to reduce its Cognitive Complexity from 16 to the 15 allowed.
+
+Adaptability
+Maintainability
+
+
+4
+High
+
+brain-overload
+editable-source
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L383
+6min effort
+4 hours ago
+
+
+Refactor this function to reduce its Cognitive Complexity from 17 to the 15 allowed.
+
+Adaptability
+Maintainability
+
+
+4
+High
+
+brain-overload
+editable-source
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L621
+7min effort
+4 hours ago
+
+
+Refactor this function to reduce its Cognitive Complexity from 16 to the 15 allowed.
+
+Adaptability
+Maintainability
+
+
+4
+High
+
+brain-overload
+editable-source
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L763
+6min effort
+4 hours ago
+
+
+Refactor this function to reduce its Cognitive Complexity from 16 to the 15 allowed.
+
+Adaptability
+Maintainability
+
+
+4
+High
+
+brain-overload
+editable-source
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L1041
+6min effort
+4 hours ago
+
+
+Refactor this function to reduce its Cognitive Complexity from 32 to the 15 allowed.
+
+Adaptability
+Maintainability
+
+
+4
+High
+
+brain-overload
+editable-source
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L1316
+22min effort
+4 hours ago
+server/src/routes/rpa.ts
+
+
+Refactor this function to reduce its Cognitive Complexity from 24 to the 15 allowed.
+
+Adaptability
+Maintainability
+
+
+4
+High
+
+brain-overload
+editable-source
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L709
+14min effort
+1 hour ago
+server/test/routeTable.ts
 
 
 Refactor this function to reduce its Cognitive Complexity from 30 to the 15 allowed.
@@ -502,9 +611,9 @@ Open
 Drover, Rob
 Drover, Rob
 
-L394
+L72
 20min effort
-4 days ago
+12 minutes ago
 
 
 Refactor this function to reduce its Cognitive Complexity from 16 to the 15 allowed.
@@ -523,1062 +632,25 @@ editable-source
 
 Open
 
-Not assigned
-
-L714
-6min effort
-15 days ago
-server/src/routes/documents.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 51 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L254
-41min effort
-15 days ago
-
-
-Refactor this function to reduce its Cognitive Complexity from 19 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
 Drover, Rob
 Drover, Rob
-
-L508
-9min effort
-4 days ago
-server/src/routes/entities.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 22 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L232
-12min effort
-15 days ago
-server/src/routes/filingFrequencies.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 37 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L232
-27min effort
-15 days ago
-
-
-Refactor this function to reduce its Cognitive Complexity from 39 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L369
-29min effort
-15 days ago
-server/src/routes/nexus/aggregates.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 43 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L97
-33min effort
-15 days ago
-server/src/routes/tasks.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 22 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L436
-12min effort
-15 days ago
-
-
-Refactor this function to reduce its Cognitive Complexity from 16 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L677
-6min effort
-15 days ago
-server/src/scripts/auditDocumentBlobs.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 31 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L70
-21min effort
-15 days ago
-server/src/scripts/reconcilePhysicalNexus.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 31 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L44
-21min effort
-15 days ago
-server/src/scripts/rescanPendingDocuments.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 43 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L84
-33min effort
-15 days ago
-server/src/services/emailService.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 19 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L426
-9min effort
-15 days ago
-server/src/services/nexusEvaluation.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 24 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L371
-14min effort
-15 days ago
-server/src/services/nexusIngestion.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 39 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L168
-29min effort
-15 days ago
-server/src/services/physicalNexus.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 16 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L101
-6min effort
-15 days ago
-server/src/services/scheduler.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 24 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L142
-14min effort
-15 days ago
-server/src/services/translation/canonicalSchema.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 17 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L54
-7min effort
-15 days ago
-server/src/services/translation/configSchema.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 22 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L234
-12min effort
-15 days ago
-server/src/services/translation/engine.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 64 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L87
-54min effort
-15 days ago
-server/.../services/translation/formula/evaluator.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 45 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L87
-35min effort
-15 days ago
-server/.../services/translation/formula/tokenizer.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 52 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L34
-42min effort
-15 days ago
-server/src/utils/salesRowAmounts.ts
-
-
-Refactor this function to reduce its Cognitive Complexity from 33 to the 15 allowed.
-
-Adaptability
-Maintainability
-
-
-4
-High
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Drover, Rob
-Drover, Rob
-
-L132
-23min effort
-4 days ago
-client/e2e/a11y-detail.spec.ts
-
-
-Replace this fixed wait with a synchronization on an observable condition.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-bad-practice
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L35
-20min effort
-15 days ago
-client/e2e/approval.spec.ts
-
-
-Remove this unit test or explain why it is ignored.
-
-Adaptability
-Maintainability
-
-
-2
-Medium
-
-cypress
-editable-source
-...
-+
-
-
-Open
-
-Not assigned
-
-L80
-10min effort
-15 days ago
-
-
-Remove this unit test or explain why it is ignored.
-
-Adaptability
-Maintainability
-
-
-2
-Medium
-
-cypress
-editable-source
-...
-+
-
-
-Open
-
-Not assigned
-
-L112
-10min effort
-15 days ago
-
-
-Remove this unit test or explain why it is ignored.
-
-Adaptability
-Maintainability
-
-
-2
-Medium
-
-cypress
-editable-source
-...
-+
-
-
-Open
-
-Not assigned
 
 L126
-10min effort
-15 days ago
-client/e2e/document-upload.spec.ts
+6min effort
+12 minutes ago
 
 
-Remove this unit test or explain why it is ignored.
-
-Adaptability
-Maintainability
-
-
-2
-Medium
-
-cypress
-editable-source
-...
-+
-
-
-Open
-
-Not assigned
-
-L78
-10min effort
-15 days ago
-
-
-Remove this unit test or explain why it is ignored.
+Refactor this function to reduce its Cognitive Complexity from 16 to the 15 allowed.
 
 Adaptability
 Maintainability
 
 
-2
-Medium
-
-cypress
-editable-source
-...
-+
-
-
-Open
-
-Not assigned
-
-L95
-10min effort
-15 days ago
-
-
-Remove this unit test or explain why it is ignored.
-
-Adaptability
-Maintainability
-
-
-2
-Medium
-
-cypress
-editable-source
-...
-+
-
-
-Open
-
-Not assigned
-
-L118
-10min effort
-15 days ago
-
-
-Remove this unit test or explain why it is ignored.
-
-Adaptability
-Maintainability
-
-
-2
-Medium
-
-cypress
-editable-source
-...
-+
-
-
-Open
-
-Not assigned
-
-L134
-10min effort
-15 days ago
-
-
-Remove this unit test or explain why it is ignored.
-
-Adaptability
-Maintainability
-
-
-2
-Medium
-
-cypress
-editable-source
-...
-+
-
-
-Open
-
-Not assigned
-
-L148
-10min effort
-15 days ago
-
-
-Remove this unit test or explain why it is ignored.
-
-Adaptability
-Maintainability
-
-
-2
-Medium
-
-cypress
-editable-source
-...
-+
-
-
-Open
-
-Not assigned
-
-L161
-10min effort
-15 days ago
-
-
-Remove this unit test or explain why it is ignored.
-
-Adaptability
-Maintainability
-
-
-2
-Medium
-
-cypress
-editable-source
-...
-+
-
-
-Open
-
-Not assigned
-
-L187
-10min effort
-15 days ago
-client/e2e/visual-rerun.spec.ts
-
-
-Replace this fixed wait with a synchronization on an observable condition.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-bad-practice
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L82
-20min effort
-15 days ago
-
-
-Replace this fixed wait with a synchronization on an observable condition.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-bad-practice
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L131
-20min effort
-15 days ago
-
-
-Replace this fixed wait with a synchronization on an observable condition.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-bad-practice
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L152
-20min effort
-15 days ago
-
-
-Replace this fixed wait with a synchronization on an observable condition.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-bad-practice
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L160
-20min effort
-15 days ago
-
-
-Replace this fixed wait with a synchronization on an observable condition.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-bad-practice
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L166
-20min effort
-15 days ago
-client/e2e/visual-smoke.spec.ts
-
-
-Replace this fixed wait with a synchronization on an observable condition.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-bad-practice
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L135
-20min effort
-15 days ago
-
-
-Replace this fixed wait with a synchronization on an observable condition.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-bad-practice
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L173
-20min effort
-15 days ago
-
-
-Replace this fixed wait with a synchronization on an observable condition.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-bad-practice
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L175
-20min effort
-15 days ago
-
-
-Replace this fixed wait with a synchronization on an observable condition.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-bad-practice
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L184
-20min effort
-15 days ago
-
-
-Replace this fixed wait with a synchronization on an observable condition.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-bad-practice
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L190
-20min effort
-15 days ago
-client/src/components/CommandPalette.tsx
-
-
-Refactor this code to not use nested template literals.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
+4
+High
 
 brain-overload
-confusing
-...
+editable-source
 +
 
 
@@ -1586,1171 +658,22 @@ Open
 
 Drover, Rob
 Drover, Rob
-
-L95
-10min effort
-4 days ago
-client/src/components/DetermineTriggerDialog.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L70
-5min effort
-15 days ago
-client/src/components/Layout.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L438
-5min effort
-15 days ago
-client/src/components/SortableHeader.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L17
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L19
-5min effort
-15 days ago
-client/src/components/TenantSelect.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L28
-5min effort
-15 days ago
-client/src/components/USMap.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L102
-5min effort
-15 days ago
-client/src/components/translation/ConfigEditor.tsx
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L172
-5min effort
-15 days ago
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L426
-5min effort
-15 days ago
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L474
-5min effort
-15 days ago
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L496
-5min effort
-15 days ago
-client/src/components/translation/ReferenceTablesTab.tsx
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L207
-5min effort
-15 days ago
-client/src/components/ui/segmented-control.tsx
-
-
-The object passed as the value prop to the Context provider changes every render. To fix this consider wrapping it in a useMemo hook.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L35
-5min effort
-15 days ago
-
-
-Use <details>, <fieldset>, <optgroup>, or <address> instead of the "group" role to ensure accessibility across all devices.
-
-Consistency
-Maintainability
-
-
-2
-Medium
-
-accessibility
-react
-+
-
-
-Open
-
-Not assigned
-
-L36
-5min effort
-15 days ago
-client/src/components/ui/table-skeleton.tsx
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L27
-5min effort
-15 days ago
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L35
-5min effort
-15 days ago
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L37
-5min effort
-15 days ago
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L59
-5min effort
-15 days ago
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L82
-5min effort
-15 days ago
-client/src/hooks/useTheme.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L39
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L45
-5min effort
-15 days ago
-client/src/pages/AdminApiKeys.tsx
-
-
-Move async function 'downloadApiDocs' to the outer scope.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-editable-source
-javascript
-...
-+
-
-
-Open
-
-Not assigned
-
-L137
-5min effort
-15 days ago
-
-
-Prefer `childNode.remove()` over `parentNode.removeChild(childNode)`.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-dom
-editable-source
-...
-+
-
-
-Open
-
-Not assigned
 
 L147
-2min effort
-15 days ago
+6min effort
+12 minutes ago
 
 
-Move async function 'copyToClipboard' to the outer scope.
+Refactor this function to reduce its Cognitive Complexity from 24 to the 15 allowed.
 
-Intentionality
+Adaptability
 Maintainability
 
 
-2
-Medium
-
-editable-source
-javascript
-...
-+
-
-
-Open
-
-Not assigned
-
-L196
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L464
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L500
-5min effort
-15 days ago
-client/src/pages/AdminAudit.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Drover, Rob
-Drover, Rob
-
-L106
-5min effort
-4 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Drover, Rob
-Drover, Rob
-
-L111
-5min effort
-4 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Drover, Rob
-Drover, Rob
-
-L122
-5min effort
-4 days ago
-client/src/pages/AdminClientSOW.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L314
-5min effort
-15 days ago
-client/src/pages/AdminClients.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L187
-5min effort
-15 days ago
-client/src/pages/AdminEngagements.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L243
-5min effort
-15 days ago
-client/src/pages/AdminEntities.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L177
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L432
-5min effort
-15 days ago
-client/src/pages/AdminExceptions.tsx
-
-
-Move function 'ageDays' to the outer scope.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-editable-source
-javascript
-...
-+
-
-
-Open
-
-Not assigned
-
-L58
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L129
-5min effort
-15 days ago
-client/src/pages/AdminFilingFrequencies.tsx
-
-
-Prefer `childNode.remove()` over `parentNode.removeChild(childNode)`.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-dom
-editable-source
-...
-+
-
-
-Open
-
-Not assigned
-
-L182
-2min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L242
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L269
-5min effort
-15 days ago
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L479
-5min effort
-15 days ago
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L520
-5min effort
-15 days ago
-client/src/pages/AdminHierarchy.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L163
-5min effort
-15 days ago
-client/src/pages/AdminNews.tsx
-
-
-Refactor this code to not use nested template literals.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
+4
+High
 
 brain-overload
-confusing
-...
-+
-
-
-Open
-
-Not assigned
-
-L153
-10min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L366
-5min effort
-15 days ago
-client/src/pages/AdminNotificationTemplates.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L234
-5min effort
-15 days ago
-client/src/pages/AdminPhysicalNexus.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L258
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L525
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L634
-5min effort
-15 days ago
-client/src/pages/AdminUsers.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L140
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
 editable-source
 +
 
@@ -2760,360 +683,46 @@ Open
 Drover, Rob
 Drover, Rob
 
-L435
-5min effort
-4 days ago
-client/src/pages/Approvals.tsx
+L181
+14min effort
+12 minutes ago
 
 
-Move async function 'viewDocument' to the outer scope.
+Refactor this function to reduce its Cognitive Complexity from 19 to the 15 allowed.
 
-Intentionality
+Adaptability
 Maintainability
 
 
-2
-Medium
-
-editable-source
-javascript
-...
-+
-
-
-Open
-
-Not assigned
-
-L96
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L118
-5min effort
-15 days ago
-client/src/pages/BulkUpload.tsx
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L222
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L354
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Drover, Rob
-Drover, Rob
-
-L470
-5min effort
-4 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Drover, Rob
-Drover, Rob
-
-L471
-5min effort
-4 days ago
-client/src/pages/Dashboard.tsx
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L114
-5min effort
-15 days ago
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L132
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L150
-5min effort
-15 days ago
-
-
-Refactor this code to not use nested template literals.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
+4
+High
 
 brain-overload
-confusing
-...
-+
-
-
-Open
-
-Not assigned
-
-L170
-10min effort
-15 days ago
-client/src/pages/Documents.tsx
-
-
-Move async function 'handleDownload' to the outer scope.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-editable-source
-javascript
-...
-+
-
-
-Open
-
-Not assigned
-
-L113
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
 editable-source
 +
 
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L178
-5min effort
-15 days ago
+L270
+9min effort
+12 minutes ago
 
 
-Use a stable ID as key, because the index changes when the list changes.
+Refactor this function to reduce its Cognitive Complexity from 32 to the 15 allowed.
 
-Intentionality
+Adaptability
 Maintainability
 
 
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L298
-5min effort
-15 days ago
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L299
-5min effort
-15 days ago
-client/src/pages/FilingCalendar.tsx
-
-
-Refactor this code to not use nested template literals.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
+4
+High
 
 brain-overload
-confusing
-...
+editable-source
 +
 
 
@@ -3122,35 +731,13 @@ Open
 Drover, Rob
 Drover, Rob
 
-L97
-10min effort
-4 days ago
+L340
+22min effort
+12 minutes ago
+scripts/api/generate-openapi.mjs
 
 
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L233
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
+Extract the assignment of "errors[status]" from this expression.
 
 Intentionality
 Maintainability
@@ -3159,723 +746,8 @@ Maintainability
 2
 Medium
 
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L235
-5min effort
-15 days ago
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L357
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L419
-5min effort
-15 days ago
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L465
-5min effort
-15 days ago
-client/src/pages/Integrations.tsx
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L144
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L189
-5min effort
-15 days ago
-client/src/pages/Invoices.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L162
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L169
-5min effort
-15 days ago
-client/src/pages/Login.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L131
-5min effort
-15 days ago
-client/src/pages/MonthlyData.tsx
-
-
-Refactor this code to not use nested template literals.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-brain-overload
-confusing
-...
-+
-
-
-Open
-
-Not assigned
-
-L106
-10min effort
-15 days ago
-
-
-Use <input type="button">, <input type="image">, <input type="reset">, <input type="submit">, or <button> instead of the "button" role to ensure accessibility across all devices.
-
-Consistency
-Maintainability
-
-
-2
-Medium
-
-accessibility
-react
-+
-
-
-Open
-
-Not assigned
-
-L178
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L231
-5min effort
-15 days ago
-
-
-Refactor this code to not use nested template literals.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-brain-overload
-confusing
-...
-+
-
-
-Open
-
-Not assigned
-
-L231
-10min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L231
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L245
-5min effort
-15 days ago
-client/src/pages/NexusReviewQueue.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L113
-5min effort
-15 days ago
-client/src/pages/NexusStatus.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L305
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L321
-5min effort
-15 days ago
-client/src/pages/Reports.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L233
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L261
-5min effort
-15 days ago
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L269
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L279
-5min effort
-15 days ago
-client/src/pages/Sessions.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L95
-5min effort
-15 days ago
-client/src/pages/TaskDetail.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L256
-5min effort
-15 days ago
-
-
-Refactor this code to not use nested template literals.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-brain-overload
-confusing
-...
-+
-
-
-Open
-
-Not assigned
-
-L256
-10min effort
-15 days ago
-client/src/pages/TranslationConfigs.tsx
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L107
-5min effort
-15 days ago
-client/src/pages/TranslationSubmissions.tsx
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L142
-5min effort
-15 days ago
-
-
-Use a stable ID as key, because the index changes when the list changes.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-jsx
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L185
-5min effort
-15 days ago
-
-
-Move async function 'downloadLoadFile' to the outer scope.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-editable-source
-javascript
-...
-+
-
-
-Open
-
-Not assigned
-
-L281
-5min effort
-15 days ago
-scripts/ci/osv-gate.mjs
-
-
-Prefer top-level await over using a promise chain.
-
-Consistency
-Maintainability
-
-
-2
-Medium
-
-async
-editable-source
-...
-+
-
-
-Open
-
-Not assigned
-
-L271
-5min effort
-15 days ago
-scripts/diagrams/generate-diagrams.mjs
-
-
-Refactor this code to not use nested template literals.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-brain-overload
-confusing
-...
+cwe
+suspicious
 +
 
 
@@ -3884,12 +756,12 @@ Open
 Drover, Rob
 Drover, Rob
 
-L946
-10min effort
-1 day ago
+L371
+5min effort
+12 minutes ago
 
 
-Refactor this code to not use nested template literals.
+Extract the assignment of "paths[p]" from this expression.
 
 Intentionality
 Maintainability
@@ -3898,9 +770,8 @@ Maintainability
 2
 Medium
 
-brain-overload
-confusing
-...
+cwe
+suspicious
 +
 
 
@@ -3909,12 +780,13 @@ Open
 Drover, Rob
 Drover, Rob
 
-L1113
-10min effort
-1 day ago
+L577
+5min effort
+12 minutes ago
+scripts/ci/ci-local.sh
 
 
-Refactor this code to not use nested template literals.
+Assign this positional parameter to a local variable.
 
 Intentionality
 Maintainability
@@ -3923,9 +795,8 @@ Maintainability
 2
 Medium
 
-brain-overload
-confusing
-...
+readability
+shell
 +
 
 
@@ -3934,12 +805,12 @@ Open
 Drover, Rob
 Drover, Rob
 
-L1412
-10min effort
-1 day ago
+L50
+5min effort
+4 hours ago
 
 
-Refactor this code to not use nested template literals.
+Assign this positional parameter to a local variable.
 
 Intentionality
 Maintainability
@@ -3948,9 +819,8 @@ Maintainability
 2
 Medium
 
-brain-overload
-confusing
-...
+readability
+shell
 +
 
 
@@ -3959,296 +829,10 @@ Open
 Drover, Rob
 Drover, Rob
 
-L1428
-10min effort
-1 day ago
-server/src/routes/admin.ts
-
-
-Prefer default parameters over reassignment.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-...
-+
-
-
-Open
-
-Not assigned
-
-L38
+L53
 5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L947
-5min effort
-15 days ago
-server/src/routes/documents.ts
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L408
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L411
-5min effort
-15 days ago
-server/src/routes/filingFrequencies.ts
-
-
-Replace this nested "if" with a more direct "else if".
-
-Consistency
-Maintainability
-
-
-2
-Medium
-
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L553
-5min effort
-15 days ago
-server/src/routes/nexus/aggregates.ts
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L258
-5min effort
-15 days ago
-server/src/routes/tasks.ts
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L876
-5min effort
-15 days ago
-server/src/scripts/generateAzureChangeRequest.ts
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L156
-5min effort
-15 days ago
-server/src/scripts/generateBpoUatTestPlan.ts
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L128
-5min effort
-15 days ago
-server/src/scripts/generateUatTestPlan.ts
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L127
-5min effort
-15 days ago
-server/src/scripts/reconcilePhysicalNexus.ts
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L81
-5min effort
-15 days ago
-server/src/scripts/rescanPendingDocuments.ts
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L107
-5min effort
-15 days ago
-server/src/services/blobStorage.ts
+4 hours ago
+scripts/code-reference/generate-code-reference.mjs
 
 
 Use 'String#startsWith' method instead.
@@ -4268,14 +852,15 @@ es2015
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L39
+L635
 5min effort
-15 days ago
+4 hours ago
 
 
-Use 'String#startsWith' method instead.
+Refactor this code to not use nested template literals.
 
 Intentionality
 Maintainability
@@ -4284,47 +869,174 @@ Maintainability
 2
 Medium
 
-editable-source
-es2015
-...
-+
-
-
-Open
-
-Not assigned
-
-L48
-5min effort
-15 days ago
-server/src/services/emailService.ts
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
+brain-overload
 confusing
-editable-source
+...
 +
 
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L589
-5min effort
-15 days ago
-server/src/services/nexusTriggerTypes.ts
+L1300
+10min effort
+4 hours ago
 
 
-`NEXUS_CREATING` should be a `Set`, and use `NEXUS_CREATING.has()` to check existence or non-existence.
+Refactor this code to not use nested template literals.
+
+Intentionality
+Maintainability
+
+
+2
+Medium
+
+brain-overload
+confusing
+...
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L1319
+10min effort
+4 hours ago
+
+
+Refactor this code to not use nested template literals.
+
+Intentionality
+Maintainability
+
+
+2
+Medium
+
+brain-overload
+confusing
+...
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L1319
+10min effort
+4 hours ago
+
+
+Refactor this code to not use nested template literals.
+
+Intentionality
+Maintainability
+
+
+2
+Medium
+
+brain-overload
+confusing
+...
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L1328
+10min effort
+4 hours ago
+
+
+Refactor this code to not use nested template literals.
+
+Intentionality
+Maintainability
+
+
+2
+Medium
+
+brain-overload
+confusing
+...
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L1332
+10min effort
+4 hours ago
+
+
+Refactor this code to not use nested template literals.
+
+Intentionality
+Maintainability
+
+
+2
+Medium
+
+brain-overload
+confusing
+...
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L1335
+10min effort
+4 hours ago
+
+
+Refactor this code to not use nested template literals.
+
+Intentionality
+Maintainability
+
+
+2
+Medium
+
+brain-overload
+confusing
+...
++
+
+
+Open
+
+Drover, Rob
+Drover, Rob
+
+L1464
+10min effort
+4 hours ago
+server/src/routes/rpa.ts
+
+
+`numbers` should be a `Set`, and use `numbers.has()` to check existence or non-existence.
 
 Intentionality
 Maintainability
@@ -4341,63 +1053,16 @@ es2015
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L144
+L223
 5min effort
-15 days ago
-
-
-`AWAITING_REVIEW` should be a `Set`, and use `AWAITING_REVIEW.has()` to check existence or non-existence.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-editable-source
-es2015
-...
-+
-
-
-Open
-
-Not assigned
-
-L147
-5min effort
-15 days ago
+1 hour ago
 server/src/services/notifications.ts
 
 
-Async function 'notifyByRole' has too many parameters (8). Maximum allowed is 7.
-
-Adaptability
-Maintainability
-
-
-2
-Medium
-
-brain-overload
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L322
-20min effort
-15 days ago
-server/src/services/reportEngine.ts
-
-
-Extract this nested ternary operation into an independent statement.
+`numbers` should be a `Set`, and use `numbers.has()` to check existence or non-existence.
 
 Intentionality
 Maintainability
@@ -4406,66 +1071,21 @@ Maintainability
 2
 Medium
 
-confusing
 editable-source
+es2015
+...
 +
 
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L261
+L363
 5min effort
-15 days ago
-server/src/services/scheduler.ts
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L154
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L154
-5min effort
-15 days ago
-server/src/services/sowService.ts
+1 hour ago
+server/test/routeTable.ts
 
 
 Move this array "sort" operation to a separate statement or replace it with "toSorted".
@@ -4484,849 +1104,16 @@ type-dependent
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L103
+L423
 5min effort
-15 days ago
-server/src/services/tenantScope.ts
+12 minutes ago
+scripts/api/generate-openapi.mjs
 
 
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L109
-5min effort
-15 days ago
-server/src/services/translation/configSchema.ts
-
-
-Refactor this code to not use nested template literals.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-brain-overload
-confusing
-...
-+
-
-
-Open
-
-Not assigned
-
-L95
-10min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L132
-5min effort
-15 days ago
-server/.../services/translation/formula/evaluator.ts
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L66
-5min effort
-15 days ago
-
-
-Extract this nested ternary operation into an independent statement.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L163
-5min effort
-15 days ago
-server/.../services/translation/formula/functions.ts
-
-
-Refactor this code to not use nested template literals.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-brain-overload
-confusing
-...
-+
-
-
-Open
-
-Not assigned
-
-L40
-10min effort
-15 days ago
-server/.../services/translation/formula/parser.ts
-
-
-Mark this member as `readonly`.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L25
-2min effort
-15 days ago
-server/src/services/translation/referenceTables.ts
-
-
-Mark this member as `readonly`.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-confusing
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L25
-2min effort
-15 days ago
-server/src/services/translation/submissionService.ts
-
-
-Refactor this code to not use nested template literals.
-
-Intentionality
-Maintainability
-
-
-2
-Medium
-
-brain-overload
-confusing
-...
-+
-
-
-Open
-
-Not assigned
-
-L357
-10min effort
-15 days ago
-client/index.html
-
-
-Handle this exception, don't catch it at all, or explain in a comment why it is ignored.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-cwe
-error-handling
-...
-+
-
-
-Open
-
-Not assigned
-
-L16
-1h effort
-15 days ago
-client/src/components/CommandPalette.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L70
-5min effort
-15 days ago
-client/src/components/DetermineTriggerDialog.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L41
-5min effort
-15 days ago
-client/src/components/PasswordStrength.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L30
-5min effort
-15 days ago
-client/src/components/ProtectedRoute.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L27
-5min effort
-15 days ago
-client/src/components/SortableHeader.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L15
-5min effort
-15 days ago
-client/src/components/StatusBadge.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L26
-5min effort
-15 days ago
-client/src/components/TenantSelect.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L15
-5min effort
-15 days ago
-client/src/components/USMap.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L131
-5min effort
-15 days ago
-client/src/components/translation/ConfigEditor.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L39
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L331
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L411
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L451
-5min effort
-15 days ago
-client/src/components/translation/ReferenceTablesTab.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L22
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L150
-5min effort
-15 days ago
-client/src/components/ui/empty-state.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L19
-5min effort
-15 days ago
-client/src/components/ui/page-header.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L4
-5min effort
-15 days ago
-client/src/components/ui/segmented-control.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L27
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L55
-5min effort
-15 days ago
-client/src/components/ui/table-skeleton.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L21
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L55
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L75
-5min effort
-15 days ago
-client/src/hooks/useAuth.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L54
-5min effort
-15 days ago
-client/src/hooks/useConfirm.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L66
-5min effort
-15 days ago
-client/src/hooks/useTheme.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L36
-5min effort
-15 days ago
-client/src/lib/format.ts
-
-
-Replace this union type with a type alias.
-
-Adaptability
-Maintainability
-
-
-3
-Low
-
-proficiency
-+
-
-
-Open
-
-Not assigned
-
-L22
-5min effort
-15 days ago
-client/src/lib/translationEngine.ts
-
-
-The empty object is useless.
+`for…of` can iterate over iterable, it's unnecessary to convert to an array.
 
 Intentionality
 Maintainability
@@ -5336,529 +1123,8 @@ Maintainability
 Low
 
 editable-source
-spread-operator
+performance
 ...
-+
-
-
-Open
-
-Not assigned
-
-L89
-5min effort
-15 days ago
-client/src/pages/AdminApiKeys.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L446
-5min effort
-15 days ago
-client/src/pages/AdminClientSOW.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L619
-5min effort
-15 days ago
-client/src/pages/AdminClientSettings.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L314
-5min effort
-15 days ago
-client/src/pages/AdminClients.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L241
-5min effort
-15 days ago
-client/src/pages/AdminEmailTest.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L270
-5min effort
-15 days ago
-client/src/pages/AdminEntities.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L276
-5min effort
-15 days ago
-client/src/pages/AdminFilingFrequencies.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L321
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L410
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L496
-5min effort
-15 days ago
-client/src/pages/AdminHierarchy.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L410
-5min effort
-15 days ago
-client/src/pages/AdminNews.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L284
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L520
-5min effort
-15 days ago
-client/src/pages/AdminNexusRules.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L207
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L269
-5min effort
-15 days ago
-client/src/pages/AdminNotifications.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L274
-5min effort
-15 days ago
-
-
-'clientId' PropType is defined but prop is never used
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-editable-source
-react
-...
-+
-
-
-Open
-
-Not assigned
-
-L276
-5min effort
-15 days ago
-
-
-Prefer using an optional chain expression instead, as it's more concise and easier to read.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-es2020
-...
-+
-
-
-Open
-
-Not assigned
-
-L293
-5min effort
-15 days ago
-client/src/pages/AdminPhysicalNexus.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L30
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L379
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L534
-5min effort
-15 days ago
-client/src/pages/AdminUsers.tsx
-
-
-'any' overrides all other types in this union type.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-redundant
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L36
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
 +
 
 
@@ -5867,841 +1133,9 @@ Open
 Drover, Rob
 Drover, Rob
 
-L272
+L571
 5min effort
-4 days ago
-
-
-'any' overrides all other types in this union type.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-redundant
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L273
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Drover, Rob
-Drover, Rob
-
-L404
-5min effort
-4 days ago
-client/src/pages/Approvals.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L259
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L326
-5min effort
-15 days ago
-client/src/pages/BulkUpload.tsx
-
-
-Prefer `Blob#text()` over `FileReader#readAsText(blob)`.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-javascript
-...
-+
-
-
-Open
-
-Not assigned
-
-L100
-5min effort
-15 days ago
-client/src/pages/ChangePassword.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L82
-5min effort
-15 days ago
-client/src/pages/Dashboard.tsx
-
-
-'any' overrides all other types in this union type.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-redundant
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L35
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L217
-5min effort
-15 days ago
-client/src/pages/FilingCalendar.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Drover, Rob
-Drover, Rob
-
-L244
-5min effort
-4 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L321
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L387
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L518
-5min effort
-15 days ago
-client/src/pages/Integrations.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L93
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L223
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L345
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L400
-5min effort
-15 days ago
-client/src/pages/Invoices.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L204
-5min effort
-15 days ago
-client/src/pages/Login.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L299
-5min effort
-15 days ago
-client/src/pages/NewsFeed.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L212
-5min effort
-15 days ago
-client/src/pages/NexusReviewQueue.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L231
-5min effort
-15 days ago
-client/src/pages/NexusStatus.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L258
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L351
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L415
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L487
-5min effort
-15 days ago
-client/src/pages/Reports.tsx
-
-
-'any' overrides all other types in this union type.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-redundant
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L72
-5min effort
-15 days ago
-client/src/pages/Sessions.tsx
-
-
-Use the "RegExp.exec()" method instead.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-regex
-...
-+
-
-
-Open
-
-Not assigned
-
-L175
-5min effort
-15 days ago
-
-
-Use the "RegExp.exec()" method instead.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-regex
-...
-+
-
-
-Open
-
-Not assigned
-
-L176
-5min effort
-15 days ago
-client/src/pages/TaskDetail.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L72
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L81
-5min effort
-15 days ago
-client/src/pages/TranslationConfigs.tsx
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L188
-5min effort
-15 days ago
-
-
-Mark the props of the component as read-only.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-react
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L294
-5min effort
-15 days ago
-client/src/pages/__tests__/Dashboard.test.tsx
-
-
-Prefer "expect(skeletons).toHaveLength(4)" over this generic assertion for better reporting; it works on any object with a numeric length property.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-chai
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L71
-1min effort
-15 days ago
-client/src/services/api.ts
-
-
-Prefer using nullish coalescing operator (`??=`) instead of an assignment expression, as it is simpler to read.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-es2020
-nullish-coalescing
-...
-+
-
-
-Open
-
-Not assigned
-
-L79
-5min effort
-15 days ago
-
-
-Use the "RegExp.exec()" method instead.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-regex
-...
-+
-
-
-Open
-
-Not assigned
-
-L95
-5min effort
-15 days ago
-scripts/buildRegionalFbTaxPdfs.js
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L413
-5min effort
-15 days ago
+12 minutes ago
 scripts/ci/osv-gate.mjs
 
 
@@ -6722,505 +1156,12 @@ es2017
 
 Open
 
-Not assigned
-
-L183
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L244
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L250
-5min effort
-15 days ago
-scripts/diagrams/generate-diagrams.mjs
-
-
-`String.raw` should be used to avoid escaping `\`.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-es2015
-...
-+
-
-
-Open
-
 Drover, Rob
 Drover, Rob
-
-L263
-5min effort
-1 day ago
-
-
-`String.raw` should be used to avoid escaping `\`.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-es2015
-...
-+
-
-
-Open
-
-Drover, Rob
-Drover, Rob
-
-L308
-5min effort
-1 day ago
-
-
-`String.raw` should be used to avoid escaping `\`.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-es2015
-...
-+
-
-
-Open
-
-Drover, Rob
-Drover, Rob
-
-L309
-5min effort
-1 day ago
-
-
-Merge these Array#push() calls into a single call with multiple arguments.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-performance
-...
-+
-
-
-Open
-
-Drover, Rob
-Drover, Rob
-
-L831
-5min effort
-1 day ago
-server/src/app.ts
-
-
-Wrapping single-element array with `Promise.all()` is unnecessary.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-confusing
-editable-source
-...
-+
-
-
-Open
-
-Not assigned
-
-L166
-2min effort
-15 days ago
-server/src/migrations/20260414000002_notification_preferences.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L22
-5min effort
-15 days ago
-server/src/migrations/20260425000004_phase5_co_homerule.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L43
-5min effort
-15 days ago
-server/src/migrations/20260425000008_news_feed.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L91
-5min effort
-15 days ago
-server/src/migrations/20260523000002_seed_notification_templates.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L89
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L95
-5min effort
-15 days ago
-server/src/migrations/20260523000003_seed_new_notification_templates.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L76
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L81
-5min effort
-15 days ago
-server/src/migrations/20260904000001_nexus_trigger_determination.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L103
-5min effort
-15 days ago
-server/src/migrations/20260904000002_backfill_attestation_triggers.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L56
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L63
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L108
-5min effort
-15 days ago
-server/src/routes/filingFrequencies.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L292
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
 
 L301
 5min effort
-15 days ago
+1 hour ago
 
 
 Unexpected `await` inside a loop.
@@ -7240,1251 +1181,13 @@ es2017
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L310
+L357
 5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L314
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L319
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L474
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L481
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L493
-5min effort
-15 days ago
-server/src/routes/nexus/aggregates.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L167
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L175
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L212
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L234
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L237
-5min effort
-15 days ago
-server/src/routes/nexus/attestations.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L172
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L178
-5min effort
-15 days ago
-server/src/routes/notificationAdmin.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L162
-5min effort
-15 days ago
-server/src/routes/notifications.ts
-
-
-'../middleware/auth' imported multiple times.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-editable-source
-es2015
-+
-
-
-Open
-
-Not assigned
-
-L3
-1min effort
-15 days ago
-
-
-'../middleware/auth' imported multiple times.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-editable-source
-es2015
-+
-
-
-Open
-
-Not assigned
-
-L6
-1min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L230
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L241
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L243
-5min effort
-15 days ago
-server/src/routes/translation.ts
-
-
-Prefer `.some(…)` over `.find(…)`.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L236
-5min effort
-15 days ago
-server/src/scripts/auditDocumentBlobs.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L103
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L173
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L176
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L177
-5min effort
-15 days ago
-server/src/scripts/auditEmailDeliveries.ts
-
-
-`String.raw` should be used to avoid escaping `\`.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-es2015
-...
-+
-
-
-Open
-
-Not assigned
-
-L213
-5min effort
-15 days ago
-server/src/scripts/generateApiDocs.ts
-
-
-`String.raw` should be used to avoid escaping `\`.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-es2015
-...
-+
-
-
-Open
-
-Not assigned
-
-L463
-5min effort
-15 days ago
-
-
-`String.raw` should be used to avoid escaping `\`.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-es2015
-...
-+
-
-
-Open
-
-Not assigned
-
-L490
-5min effort
-15 days ago
-
-
-`String.raw` should be used to avoid escaping `\`.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-es2015
-...
-+
-
-
-Open
-
-Not assigned
-
-L503
-5min effort
-15 days ago
-server/src/scripts/generateUserGuide.ts
-
-
-`String.raw` should be used to avoid escaping `\`.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-es2015
-...
-+
-
-
-Open
-
-Not assigned
-
-L620
-5min effort
-15 days ago
-server/src/scripts/reconcilePhysicalNexus.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L56
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L59
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L67
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L74
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L92
-5min effort
-15 days ago
-server/src/scripts/rescanPendingDocuments.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L105
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L118
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L120
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L144
-5min effort
-15 days ago
-server/src/scripts/seed.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L65
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L92
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L112
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L145
-5min effort
-15 days ago
-server/src/scripts/seedPhase2.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L29
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L59
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L105
-5min effort
-15 days ago
-server/src/scripts/testEvaluation.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L44
-5min effort
-15 days ago
-server/src/services/blobStorage.ts
-
-
-The empty object is useless.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-spread-operator
-...
-+
-
-
-Open
-
-Not assigned
-
-L192
-5min effort
-15 days ago
-
-
-Use the "RegExp.exec()" method instead.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-regex
-...
-+
-
-
-Open
-
-Not assigned
-
-L282
-5min effort
-15 days ago
-server/src/services/defenderScan.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L230
-5min effort
-15 days ago
-server/src/services/emailService.ts
-
-
-Use the "RegExp.exec()" method instead.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-regex
-...
-+
-
-
-Open
-
-Not assigned
-
-L77
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L421
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L580
-5min effort
-15 days ago
-server/src/services/exportEngine.ts
+1 hour ago
+scripts/code-reference/generate-code-reference.mjs
 
 
 Merge these Array#push() calls into a single call with multiple arguments.
@@ -8504,716 +1207,15 @@ performance
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L167
+L1259
 5min effort
-15 days ago
-server/src/services/keyVault.ts
+4 hours ago
 
 
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L53
-5min effort
-15 days ago
-server/src/services/mfa.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L104
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L105
-5min effort
-15 days ago
-server/src/services/newsFeed.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L105
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L119
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L122
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L164
-5min effort
-15 days ago
-
-
-`String.raw` should be used to avoid escaping `\`.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-es2015
-...
-+
-
-
-Open
-
-Not assigned
-
-L213
-5min effort
-15 days ago
-
-
-`String.raw` should be used to avoid escaping `\`.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-es2015
-...
-+
-
-
-Open
-
-Not assigned
-
-L276
-5min effort
-15 days ago
-
-
-Use the "RegExp.exec()" method instead.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-regex
-...
-+
-
-
-Open
-
-Not assigned
-
-L277
-5min effort
-15 days ago
-
-
-`String.raw` should be used to avoid escaping `\`.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-es2015
-...
-+
-
-
-Open
-
-Not assigned
-
-L283
-5min effort
-15 days ago
-
-
-Use the "RegExp.exec()" method instead.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-regex
-...
-+
-
-
-Open
-
-Not assigned
-
-L284
-5min effort
-15 days ago
-
-
-`String.raw` should be used to avoid escaping `\`.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-es2015
-...
-+
-
-
-Open
-
-Not assigned
-
-L328
-5min effort
-15 days ago
-server/src/services/nexusEvaluation.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L76
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L118
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L139
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L606
-5min effort
-15 days ago
-server/src/services/nexusIngestion.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L233
-5min effort
-15 days ago
-server/src/services/notifications.ts
-
-
-Replace this union type with a type alias.
-
-Adaptability
-Maintainability
-
-
-3
-Low
-
-proficiency
-+
-
-
-Open
-
-Not assigned
-
-L34
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L334
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L361
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L366
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L367
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L371
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L815
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L823
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L838
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L840
-5min effort
-15 days ago
-server/src/services/physicalNexus.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L222
-5min effort
-15 days ago
-server/src/services/scheduler.ts
-
-
-Merge these Array#push() calls into a single call with multiple arguments.
+`for…of` can iterate over iterable, it's unnecessary to convert to an array.
 
 Intentionality
 Maintainability
@@ -9230,14 +1232,16 @@ performance
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L24
+L1410
 5min effort
-15 days ago
+4 hours ago
+server/src/config/endpoints.ts
 
 
-Merge these Array#push() calls into a single call with multiple arguments.
+Unnecessary use of conditional expression for default assignment.
 
 Intentionality
 Maintainability
@@ -9247,480 +1251,21 @@ Maintainability
 Low
 
 editable-source
-performance
-...
 +
 
 
 Open
 
-Not assigned
-
-L27
-5min effort
-15 days ago
-
-
-Merge these Array#push() calls into a single call with multiple arguments.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-performance
-...
-+
-
-
-Open
-
-Not assigned
-
-L48
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L149
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L155
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L181
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L187
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L193
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L194
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L224
-5min effort
-15 days ago
-server/src/services/sessionStore.ts
-
-
-'any' overrides all other types in this union type.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-redundant
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L46
-5min effort
-15 days ago
-server/src/services/sowService.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L425
-5min effort
-15 days ago
-server/src/services/translation/configService.ts
-
-
-Prefer using nullish coalescing operator (`??=`) instead of an assignment expression, as it is simpler to read.
-
-Consistency
-Maintainability
-
-
-3
-Low
-
-es2020
-nullish-coalescing
-...
-+
-
-
-Open
-
-Not assigned
-
-L172
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L211
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L215
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
+Drover, Rob
+Drover, Rob
 
 L220
 5min effort
-15 days ago
+1 hour ago
+server/src/routes/auth.ts
 
 
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L228
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L232
-5min effort
-15 days ago
-
-
-Prefer using an optional chain expression instead, as it's more concise and easier to read.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-es2020
-...
-+
-
-
-Open
-
-Not assigned
-
-L353
-5min effort
-15 days ago
-server/src/services/translation/engine.ts
-
-
-'unknown' overrides all other types in this union type.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-redundant
-type-dependent
-+
-
-
-Open
-
-Not assigned
-
-L88
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L113
-5min effort
-15 days ago
-server/.../services/translation/formula/evaluator.ts
-
-
-Use a "for...of" loop, since the index is only used to read array elements.
+Use the opposite operator (>=) instead.
 
 Consistency
 Maintainability
@@ -9729,21 +1274,23 @@ Maintainability
 3
 Low
 
-clumsy
+editable-source
+pitfall
 +
 
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L148
-5min effort
-15 days ago
-server/.../services/translation/formula/tokenizer.ts
+L902
+2min effort
+1 hour ago
+server/src/services/scheduler.ts
 
 
-Use concise character class syntax '\w' instead of '[A-Za-z0-9_]'.
+`Promise.allSettled(…)` accepts iterable as argument, it's unnecessary to convert to an array.
 
 Intentionality
 Maintainability
@@ -9753,194 +1300,48 @@ Maintainability
 Low
 
 editable-source
-regex
+performance
 ...
 +
 
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L111
+L320
 5min effort
-15 days ago
-server/.../services/translation/parsers/csvParser.ts
+4 hours ago
+server/test/routeTable.ts
 
 
-'h' may use Object's default stringification format ('[object Object]') when stringified.
+Prefer `.at(…)` over `[….length - index]`.
 
-Intentionality
+Consistency
 Maintainability
 
 
 3
 Low
 
-object
-string
+editable-source
+es2022
 ...
 +
 
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L63
+L278
 5min effort
-15 days ago
-server/src/services/translation/persistence.ts
+12 minutes ago
 
 
-'raw' will use Object's default stringification format ('[object Object]') when stringified.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-object
-string
-...
-+
-
-
-Open
-
-Not assigned
-
-L93
-5min effort
-15 days ago
-server/src/services/translation/serialize.ts
-
-
-'v' may use Object's default stringification format ('[object Object]') when stringified.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-object
-string
-...
-+
-
-
-Open
-
-Not assigned
-
-L40
-5min effort
-15 days ago
-server/src/services/translation/submissionService.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L67
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L84
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L99
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L238
-5min effort
-15 days ago
-server/src/services/translation/types.ts
-
-
-`String.raw` should be used to avoid escaping `\`.
+`for…of` can iterate over iterable, it's unnecessary to convert to an array.
 
 Intentionality
 Maintainability
@@ -9950,24 +1351,24 @@ Maintainability
 Low
 
 editable-source
-es2015
+performance
 ...
 +
 
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L189
+L283
 5min effort
-15 days ago
-server/src/services/ukgIntegration.ts
+12 minutes ago
 
 
-Prefer using an optional chain expression instead, as it's more concise and easier to read.
+Prefer `.at(…)` over `[….length - index]`.
 
-Intentionality
+Consistency
 Maintainability
 
 
@@ -9975,21 +1376,23 @@ Maintainability
 Low
 
 editable-source
-es2020
+es2022
 ...
 +
 
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L310
+L294
 5min effort
-15 days ago
+12 minutes ago
+server/test/unit/nexusLegendThresholds.test.ts
 
 
-Use the "RegExp.exec()" method instead.
+Prefer "expect(problems(PAGE, engine, CREATE_CLIENTS, PHASE2)).toHaveLength(2)" over this generic assertion for better reporting; it works on any object with a numeric length property.
 
 Intentionality
 Maintainability
@@ -9998,22 +1401,24 @@ Maintainability
 3
 Low
 
-editable-source
-regex
+chai
+cypress
 ...
 +
 
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L366
-5min effort
-15 days ago
+L108
+1min effort
+12 minutes ago
+server/test/unit/noHardcodedUrls.test.ts
 
 
-Use the "RegExp.exec()" method instead.
+Prefer "expect(FOUND).toHaveLength(Object.keys(ALLOWED).length)" over this generic assertion for better reporting; it works on any object with a numeric length property.
 
 Intentionality
 Maintainability
@@ -10022,218 +1427,24 @@ Maintainability
 3
 Low
 
-editable-source
-regex
+chai
+cypress
 ...
 +
 
 
 Open
 
-Not assigned
-
-L376
-5min effort
-15 days ago
-server/src/services/webhookDispatch.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
+Drover, Rob
+Drover, Rob
 
 L91
-5min effort
-15 days ago
+1min effort
+12 minutes ago
+server/test/unit/statusWritesOnlyViaMachine.test.ts
 
 
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L92
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L106
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L114
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L126
-5min effort
-15 days ago
-server/src/utils/clientIp.ts
-
-
-Use the "RegExp.exec()" method instead.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-regex
-...
-+
-
-
-Open
-
-Not assigned
-
-L20
-5min effort
-15 days ago
-server/src/utils/sortHelper.ts
-
-
-Use concise character class syntax '\w' instead of '[A-Za-z0-9_]'.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-regex
-...
-+
-
-
-Open
-
-Not assigned
-
-L64
-5min effort
-15 days ago
-
-
-Use concise character class syntax '\w' instead of '[A-Za-z0-9_]'.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-editable-source
-regex
-...
-+
-
-
-Open
-
-Not assigned
-
-L64
-5min effort
-15 days ago
-server/test/integration/migrations.test.ts
-
-
-Prefer "expect(roles).toHaveLength(6)" over this generic assertion for better reporting; it works on any object with a numeric length property.
+Prefer "expect(SITES).toHaveLength(Object.values(STATUS_WRITERS).reduce((n, w) => n + w.writes, 0))" over this generic assertion for better reporting; it works on any object with a numeric length property.
 
 Intentionality
 Maintainability
@@ -10250,15 +1461,15 @@ cypress
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L64
+L188
 1min effort
-15 days ago
-server/test/integration/nexus-isolation.test.ts
+12 minutes ago
 
 
-Prefer "expect(await db('nexus_attestations').where('client_id', clientB.id)).toHaveLength(0)" over this generic assertion for better reporting; it works on any object with a numeric length property.
+Prefer "expect(SITES.filter((s) => s.label === 'POST /:id/approve')).toHaveLength(2)" over this generic assertion for better reporting; it works on any object with a numeric length property.
 
 Intentionality
 Maintainability
@@ -10275,448 +1486,9 @@ cypress
 
 Open
 
-Not assigned
+Drover, Rob
+Drover, Rob
 
-L84
+L190
 1min effort
-15 days ago
-
-
-Prefer "expect(await db('nexus_state_status').where({ client_id: clientB.id, nexus_type: 'physical' })).toHaveLength(0)" over this generic assertion for better reporting; it works on any object with a numeric length property.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-chai
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L85
-1min effort
-15 days ago
-
-
-Prefer "expect(await db('corporate_hierarchy').where('client_id', clientB.id)).toHaveLength(0)" over this generic assertion for better reporting; it works on any object with a numeric length property.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-chai
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L118
-1min effort
-15 days ago
-server/test/integration/ops-dashboard.test.ts
-
-
-Prefer "expect(opsRes.body).toHaveLength(1)" over this generic assertion for better reporting; it works on any object with a numeric length property.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-chai
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L90
-1min effort
-15 days ago
-
-
-Prefer "expect(adminRes.body).toHaveLength(2)" over this generic assertion for better reporting; it works on any object with a numeric length property.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-chai
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L101
-1min effort
-15 days ago
-server/test/integration/rpa.test.ts
-
-
-Prefer "expect(await db('rpa_deliveries').where('delivery_id', deliveryId)).toHaveLength(1)" over this generic assertion for better reporting; it works on any object with a numeric length property.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-chai
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L161
-1min effort
-15 days ago
-server/test/integration/setup.ts
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L62
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L63
-5min effort
-15 days ago
-
-
-Unexpected `await` inside a loop.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-async
-es2017
-...
-+
-
-
-Open
-
-Not assigned
-
-L146
-5min effort
-15 days ago
-server/test/integration/tasks.test.ts
-
-
-Prefer "expect(auditRows).toHaveLength(2)" over this generic assertion for better reporting; it works on any object with a numeric length property.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-chai
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L246
-1min effort
-15 days ago
-server/test/unit/blobStorage.test.ts
-
-
-Prefer "expect(parts).toHaveLength(3)" over this generic assertion for better reporting; it works on any object with a numeric length property.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-chai
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L57
-1min effort
-15 days ago
-server/test/unit/mfa.test.ts
-
-
-Prefer "expect(state.mfa_backup_codes).toHaveLength(10)" over this generic assertion for better reporting; it works on any object with a numeric length property.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-chai
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L153
-1min effort
-15 days ago
-server/test/unit/translation/configSchema.test.ts
-
-
-Prefer "expect(problems.filter((p) => p.startsWith('columns.City'))).toHaveLength(1)" over this generic assertion for better reporting; it works on any object with a numeric length property.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-chai
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L58
-1min effort
-15 days ago
-
-
-Prefer "expect(problems.filter((p) => p.startsWith('columns.Zipcode'))).toHaveLength(1)" over this generic assertion for better reporting; it works on any object with a numeric length property.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-chai
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L59
-1min effort
-15 days ago
-server/test/unit/translation/formula.test.ts
-
-
-Prefer "expect(run('NUMBER("")')).toBeNull()" over this generic assertion; dedicated matchers read better and report clearer failures.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-chai
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L167
-1min effort
-15 days ago
-server/test/unit/translation/localParity.test.ts
-
-
-Prefer "expect(r.rows.filter((row) => row.values['Shipment State'] === '')).toHaveLength(639)" over this generic assertion for better reporting; it works on any object with a numeric length property.
-
-Intentionality
-Maintainability
-
-
-3
-Low
-
-chai
-cypress
-...
-+
-
-
-Open
-
-Not assigned
-
-L65
-1min effort
-15 days ago
-server/src/routes/nexus/aggregates.ts
-
-
-Complete the task associated to this "TODO" comment.
-
-Intentionality
-Maintainability
-
-
-
-Info
-
-cwe
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L504
-0min effort
-15 days ago
-server/src/services/translation/canonicalSchema.ts
-
-
-Complete the task associated to this "TODO" comment.
-
-Intentionality
-Maintainability
-
-
-
-Info
-
-cwe
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L13
-0min effort
-15 days ago
-
-
-Complete the task associated to this "TODO" comment.
-
-Intentionality
-Maintainability
-
-
-
-Info
-
-cwe
-editable-source
-+
-
-
-Open
-
-Not assigned
-
-L42
-0min effort
-15 days ag
+12 minutes ago
